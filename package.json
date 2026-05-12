@@ -1,0 +1,44 @@
+{
+  "name": "insert-date-time",
+  "displayName": "Insert Date Time",
+  "description": "Insert the current date, time, and GMT offset at the cursor.",
+  "version": "0.0.1",
+  "publisher": "scottjmaddox",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/scottjmaddox/vscode-insert-date-time.git"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "insertDateTime.insert",
+        "title": "Insert Date Time"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "insertDateTime.insert",
+        "key": "ctrl+shift+i",
+        "mac": "cmd+shift+i",
+        "when": "editorTextFocus"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "vscode:prepublish": "npm run compile"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.8",
+    "@types/vscode": "1.90.0",
+    "typescript": "5.5.2"
+  }
+}
